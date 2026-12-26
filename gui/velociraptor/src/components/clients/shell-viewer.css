@@ -86,7 +86,7 @@ div.dt-buttons {
 }
 
 .shell-hidden {
-    display: hidden;
+    display: none;
 }
 
 .notebook-output pre, .notebook-input pre {
